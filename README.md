@@ -1,12 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=210&section=header&text=Hi%2C%20I'm%20Ankitha%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36" alt="Ankitha's profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=190&section=header&text=Building%20ideas%20into%20reality&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Building ideas into reality" />
 
   # Ankitha Shanubhogh
 
   ### Developer • Learner • Creative Problem Solver
 
-  I turn ideas into **meaningful, interactive experiences** — from creative<br>
-  web projects to desktop applications and AI experiments.
+  I turn ideas into **meaningful, interactive experiences** — from creative web projects to desktop applications and AI experiments.
 
   <a href="https://github.com/AnkithaShanubhogh?tab=repositories">
     <img src="https://img.shields.io/badge/Explore_my_work-7F5AF0?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work" />
@@ -26,12 +25,41 @@ I'm a curious developer who enjoys learning by building. My work spans **Java, J
 
 ## ✨ Featured Projects
 
-| Project | Description |
-| :--- | :--- |
-| [**Echoes: Off-World Field Guide**](https://github.com/AnkithaShanubhogh/Echoes-Off-World-Field-Guide) | An interactive guide to NASA's abandoned equipment on the Moon and Mars, created for the NASA Space Apps Challenge 2026. |
-| [**EventPulse**](https://github.com/AnkithaShanubhogh/EventPulse-Smart-College-Event-Coordinator) | A Java Swing application for managing college events, registrations, attendance, reports, and student participation. |
-| [**GifGala**](https://github.com/AnkithaShanubhogh/GifGala-Interactive_Event_Invite) | A creative event invitation website with RSVP functionality and dynamic guest messages. |
-| [**LangChain AI Projects**](https://github.com/AnkithaShanubhogh/LangChain-AI-Projects) | A collection of AI chatbot and RAG projects built with LangChain and Groq. |
+<details open>
+  <summary><b>🎉 EventPulse — Make every campus event easier to run</b></summary>
+  <br>
+  A desktop event-management app designed to bring the whole event journey together. Organize events, manage registrations, track attendance, and prepare reports from one place—with a student portal to make participation easier.
+  <br><br>
+  <b>Explore:</b> event coordination · registration · attendance · reports · student portal
+  <br><br>
+  <a href="https://github.com/AnkithaShanubhogh/EventPulse-Smart-College-Event-Coordinator">
+    <img src="https://img.shields.io/badge/Explore_EventPulse-7F5AF0?style=for-the-badge&logo=github&logoColor=white" alt="Explore EventPulse" />
+  </a>
+</details>
+
+<details>
+  <summary><b>🌙 Echoes: Off-World Field Guide</b></summary>
+  <br>
+  An interactive guide to NASA's abandoned equipment on the Moon and Mars, created for the NASA Space Apps Challenge 2026.
+  <br><br>
+  <a href="https://github.com/AnkithaShanubhogh/Echoes-Off-World-Field-Guide">Explore the project →</a>
+</details>
+
+<details>
+  <summary><b>💌 GifGala</b></summary>
+  <br>
+  A creative event invitation website with RSVP functionality and dynamic guest messages.
+  <br><br>
+  <a href="https://github.com/AnkithaShanubhogh/GifGala-Interactive_Event_Invite">Explore the project →</a>
+</details>
+
+<details>
+  <summary><b>🤖 LangChain AI Projects</b></summary>
+  <br>
+  A collection of AI chatbot and RAG projects built with LangChain and Groq.
+  <br><br>
+  <a href="https://github.com/AnkithaShanubhogh/LangChain-AI-Projects">Explore the project →</a>
+</details>
 
 ## 🧰 Technology Stack
 
@@ -54,7 +82,7 @@ I’m building my skills one project and one commit at a time. Take a look at wh
   <a href="https://github.com/AnkithaShanubhogh?tab=repositories">
     <img src="https://img.shields.io/badge/📁_Public_Repositories-Explore-7F5AF0?style=for-the-badge" alt="Explore public repositories" />
   </a>
-  <a href="https://github.com/AnkithaShanubhogh?tab=overview&from=2020-01-01&to=2026-12-31">
+  <a href="https://github.com/AnkithaShanubhogh?tab=overview">
     <img src="https://img.shields.io/badge/✨_Contribution_Activity-View-2CB67D?style=for-the-badge" alt="View GitHub contribution activity" />
   </a>
 </div>
