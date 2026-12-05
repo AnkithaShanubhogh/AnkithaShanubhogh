@@ -48,10 +48,18 @@ I'm a curious developer who enjoys learning by building. My work spans **Java, J
 
 ## 📊 GitHub Journey
 
+I’m building my skills one project and one commit at a time. Take a look at what I’m working on:
+
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AnkithaShanubhogh&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnkithaShanubhogh&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <a href="https://github.com/AnkithaShanubhogh?tab=repositories">
+    <img src="https://img.shields.io/badge/📁_Public_Repositories-Explore-7F5AF0?style=for-the-badge" alt="Explore public repositories" />
+  </a>
+  <a href="https://github.com/AnkithaShanubhogh?tab=overview&from=2020-01-01&to=2026-12-31">
+    <img src="https://img.shields.io/badge/✨_Contribution_Activity-View-2CB67D?style=for-the-badge" alt="View GitHub contribution activity" />
+  </a>
 </div>
+
+> **Currently exploring:** AI applications, interactive web experiences, and building useful tools.
 
 ---
 
